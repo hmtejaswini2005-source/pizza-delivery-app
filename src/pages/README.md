@@ -31,4 +31,8 @@ A modern pizza delivery application with cart and ordering features.
 
 ## ▶️ Run Locally
 
+## 🌐 Live Demo
+
+https://pizza-delivery-app-six.vercel.app/
+
 Clone repository:
